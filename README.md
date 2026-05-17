@@ -1,77 +1,133 @@
-# 👋 Olá, eu sou o Igor Felipe!
+# 👋 Hello, I'm Igor Felipe
 
-### ⚡ IT Coordinator | Full-Stack Developer | Technology Enthusiast
+### Backend Engineer | C# • .NET • Financial Systems
 
-Bem-vindo ao meu perfil do GitHub! Sou um profissional do setor de TI atualmente atuando como **Coordenador de TI na Atos Capital**. Sou apaixonado por arquitetura de software, desenvolvimento full-stack e otimização de processos de alta complexidade, como conciliações automáticas e integrações de gateways de pagamento.
+Welcome to my GitHub profile.
 
-No meu tempo livre, divido minha rotina entre aprimorar minhas habilidades técnicas de codificação, explorar designs modernos (fã confesso de uma boa tipografia como *Inter* e interfaces em *Dark Mode*), me dedicar aos estudos acadêmicos, família e preparação física. 
+I'm a software developer focused on backend development using **C#/.NET**, APIs and financial systems integrations. Currently working at **Atos Capital** since June 2022, contributing to the maintenance and evolution of solutions related to payment processing and system integrations.
+
+I enjoy building scalable applications, improving existing systems and continuously learning new technologies and development practices.
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+# 🛠️ Tech Stack
 
-### **Back-End**
+## Backend
+
 <p align="left">
   <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" alt="Express" />
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge" alt="REST API" />
 </p>
 
-### **Front-End & UI/UX**
+## Frontend
+
 <p align="left">
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361dafb" alt="React" />
+  <img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361dafb" alt="React" />
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23f7df1e" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
-### **Bancos de Dados & Infraestrutura**
+## Database & Tools
+
 <p align="left">
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 ---
 
-## 📈 Estatísticas do GitHub
+# 📈 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IgorFelipe-SI&show_icons=true&theme=tokyonight&count_private=true" alt="Estatísticas do GitHub de Igor" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IgorFelipe-SI&layout=compact&theme=tokyonight&langs_count=7" alt="Linguagens Mais Usadas por Igor" height="180em" />
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=IgorFelipe-SI&show_icons=true&theme=tokyonight&count_private=true" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IgorFelipe-SI&layout=compact&theme=tokyonight&langs_count=7" height="180em" />
 </p>
 
 ---
 
-## 🚀 Foco Atual e Projetos
+# 🚀 Current Focus
 
-- 💼 **Gestão & Coordenação:** Liderando equipes técnicas e alinhando entregas com foco em eficiência operacional e arquitetura resiliente.
-- 💳 **Fintech Ecosystems:** Ampla experiência em arquitetura voltada para adquirentes e gateways de pagamento (integrações e migrações complexas de APIs de pagamentos, webhooks e conciliação).
-- 🧩 **Clean Code:** Focado em refatorações profundas de código, melhoria contínua e otimização de consultas (query optimization) em bancos SQL Server.
-
----
-
-## 🧠 Curiosidades e Interesses Pessoais
-
-- 🥋 Além da tecnologia, sou fã do universo de **Naruto** (nada como a filosofia do esforço ninja para inspirar a resolução de bugs complexos!).
-- 🏃‍♂️ Atualmente mantendo uma rotina altamente disciplinada que equilibra o gerenciamento de sistemas de TI com estudos intensificados e preparação física constante.
+* Backend development with **C#/.NET**
+* REST API integrations
+* Financial systems and payment integrations
+* SQL Server performance improvements
+* Software architecture and best practices
+* Continuous learning and technical challenges
 
 ---
 
-## 📫 Como me encontrar
+# 💼 Professional Experience
 
-Se quiser trocar uma ideia sobre arquitetura de software, fintechs ou coordenação de times, fique à vontade para se conectar comigo!
+### Atos Capital — Backend Developer
+
+📅 June/2022 – Present
+
+* Development and maintenance of backend applications using C#/.NET
+* Financial systems integrations
+* REST API consumption and integrations
+* XML/JSON processing
+* GitHub and GitLab workflow experience
+* Pull Requests and Code Review participation
+
+---
+
+# 🎯 Soft Skills
+
+* Communication
+* Leadership
+* Team collaboration
+* Problem solving
+* Analytical thinking
+* Continuous learning mindset
+* Curiosity for new technologies and languages
+
+---
+
+# 📫 Contact & Social Media
 
 <p align="left">
+  <a href="mailto:igorfelipe.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
   <a href="https://www.linkedin.com/in/igorfelipe-si/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/IgorFelipe-SI" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+  <a href="https://gitlab.com/Igor_Felipe_Dev" target="_blank">
+    <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
+  </a>
+
+  <a href="https://instagram.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+
+  <a href="https://x.com/" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+
+  <a href="https://discord.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+
+  <a href="https://www.youtube.com/" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
 </p>
 
----
-
-<p align="center">
-  <i>"O trabalho duro vence o talento genial."</i> 🍥
-</p>
+* 🔗 LinkedIn: https://www.linkedin.com/in/igorfelipe-si/
+* 💻 GitHub: https://github.com/IgorFelipe-SI
+* 🦊 GitLab: https://gitlab.com/Igor_Felipe_Dev
+* 📧 Email: [igorfelipe.dev@gmail.com](mailto:igorfelipe.dev@gmail.com)
+* 📱 Phone: +55 (79) 98865-5837
+* 📍 Location: Sergipe, Brazil
